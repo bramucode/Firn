@@ -120,3 +120,5 @@ while (!won) {
         }
     }
 }
+
+You can also install the official VS Code extension (firn-language-1.0.0.vsix) for syntax highlighting, file icons, and a one-click Run button.
